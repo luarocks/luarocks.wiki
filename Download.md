@@ -1,15 +1,16 @@
 # Downloading
 
-* [https://luarocks.org/releases Releases]
+* [Releases](https://luarocks.org/releases)
 
 # Installing
 
-* [https://github.com/luarocks/luarocks/blob/master/docs/installation_instructions_for_unix.md Installation instructions for Unix] (Linux, BSDs, etc.)
-* [https://github.com/luarocks/luarocks/blob/master/docs/installation_instructions_for_macos.md Installation instructions for macOS]
-* [https://github.com/luarocks/luarocks/blob/master/docs/installation_instructions_for_windows.md Installation instructions for Windows]
+* [Installation instructions for Unix](https://github.com/luarocks/luarocks/blob/master/docs/installation_instructions_for_unix.md) (Linux, BSDs, etc.)
+* [Installation instructions for macOS](https://github.com/luarocks/luarocks/blob/master/docs/installation_instructions_for_macos.md)
+* [Installation instructions for Windows](https://github.com/luarocks/luarocks/blob/master/docs/installation_instructions_for_windows.md)
 
 This wiki is being phased out. Documentation is in `docs/` folder:
-https://github.com/luarocks/luarocks/tree/master/docs
+
+* https://github.com/luarocks/luarocks/tree/master/docs
 
 # The bleeding edge
 
