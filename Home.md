@@ -10,5 +10,3 @@ This wiki is being phased out.
 [Documentation now lives in the `docs/` folder](https://github.com/luarocks/luarocks/tree/master/docs/index.md).
 
 For downloads, see the [Releases](https://luarocks.org/releases) page.
-
-LuaRocks is free software and uses the same [[license]] as Lua.
