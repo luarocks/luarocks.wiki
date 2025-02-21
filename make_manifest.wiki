@@ -1,1 +1,0 @@
-See [[make-manifest]]. Both syntaxes are supported.

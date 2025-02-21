@@ -9,6 +9,7 @@ LuaRocks allows you to install Lua modules as self-contained packages called **[
   * [[Installing on macOS|Installation instructions for macOS]]
   * [[Installing on Windows|Installation instructions for Windows]]
 
-Documentation is moving to the `docs/` folder: https://github.com/luarocks/luarocks/tree/master/docs
+This wiki is being phased out. Documentation is in `docs/` folder:
+https://github.com/luarocks/luarocks/tree/master/docs
 
 LuaRocks is free software and uses the same [[license]] as Lua.
