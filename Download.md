@@ -9,7 +9,7 @@
 * [Installation instructions for Windows](https://github.com/luarocks/luarocks/blob/master/docs/installation_instructions_for_windows.md)
 
 This wiki is being phased out.
-[https://github.com/luarocks/luarocks/tree/master/docs/index.md](Documentation now lives in `docs/` folder).
+[Documentation now lives in `docs/` folder](https://github.com/luarocks/luarocks/tree/master/docs/index.md).
 
 # The bleeding edge
 
